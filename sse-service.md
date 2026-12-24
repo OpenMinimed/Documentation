@@ -1,16 +1,18 @@
 # Secure Session Establishment Service
 
-SSL tunnel between pump and CareLink server
+Custom Medtronic service (`00000700-0000-1000-0000-009132591325`) of the pump. Reverse engineered from MiniMed Mobile 2.5.0 (`gf.SecureSessionEstablishment*`); the app only sends requests that carry no operand.
 
+Characteristic                        | Name              | Properties (per this documentation) 
+--------------------------------------|-------------------|-----------------
+00000701-0000-1000-0000-009132591325 | SSE Control Point | Write, Indicate
+00000702-0000-1000-0000-009132591325 | SSE Data          | Write w/o response, Notify
 
-## SSE Control Point
+All fields are little-endian. The opcode field is a **u8**.
 
-### Opcodes
-
-// class SseOpCode
+## Opcodes
 
 Value | Definition
-------|------------
+------|-----------
 0x01  | Response
 0x02  | Get Status
 0x03  | Get Status Response
@@ -19,35 +21,42 @@ Value | Definition
 0x06  | Close
 0x07  | Accept End
 
+## Requests (Control Point, write)
 
-### Format of _Response Code_ response
+Field  | Data Type | Size (octets)
+-------|-----------|--------------
+Opcode | u8        | 1
 
-### Response structure
+Requests have no operand in the app.
 
-Field Name                  | Data Type    | Size (octets) | Unit
-----------------------------|--------------|---------------|------
-Opcode                      | Value 0x01   | 1             | None
-Request Opcode              | Enum of u8   | 1             | None
-Response Code Value         | Enum of u8   | 1             | None
+## Responses (Control Point, indicate)
 
-The following values are defined for the _Response Code Value_ field:
+_Response_ (0x01):
 
-Value | Definition
-------|------------
-0x01  | Success
+Field           | Data Type | Size (octets)
+----------------|-----------|--------------
+Opcode          | u8 (0x01) | 1
+Request Opcode  | u8        | 1
+Response Code   | u8        | 1
 
+_Get Status Response_ (0x03):
 
-### Format of _Get Status Response_ response
+Field  | Data Type | Size (octets)
+-------|-----------|--------------
+Opcode | u8 (0x03) | 1
+Status | u8        | 1
 
-Field Name                  | Data Type    | Size (octets) | Unit
-----------------------------|--------------|---------------|------
-Opcode                      | Value 0x03   | 1             | None
-Secure Session Status       | Enum of u8   | 1             | None
+Response Code | Definition
+--------------|-----------
+0x01          | Success
+0x02          | Operation not supported
+0x03          | Invalid operand
+0x04          | Operation not completed
 
-The following values are defined for the _Secure Session Status_ field:
+Status | Definition
+-------|-----------
+0x01   | Secured
+0x02   | In progress
+0x03   | Not secured
 
-Value | Definition
-------|------------
-0x01  | Secured
-0x02  | In Progress
-0x03  | Not Secured
+The data characteristic carries the actual handshake payload (see [Certificate Management](cm-service.md) and the app-side "secure session" code); its format is not documented yet.

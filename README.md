@@ -21,6 +21,7 @@ This is a collection of mostly reverse-engineering notes that will (hopefully) e
     * [Insulin Delivery Service](idd-service.md)
     * [Network Operational State Service](nos-service.md)
     * [Secure Session Establishment Service](sse-service.md)
+    * [Firmware Update Service](fwu-service.md)
 
 
 ## SAKE encryption

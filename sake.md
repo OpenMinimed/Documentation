@@ -103,26 +103,54 @@ Now, everything has been created in order to have an encrypted session on both s
 
 _TODO: write more about SeqCrypt_
 
-This message is used to establish a "permit" on the remote side (client). It is a signed and encrypted blob that only the remote side can decrypt. Every key database has two keys for exactly this: the `permit_decrypt_key` and `permit_auth_key`.
+This message is used to establish a "permit" on the remote side (client). It is a signed and encrypted blob that only the remote side can decrypt. Every key database has two keys for exactly this: the `permit_decrypt_key` and the `permit_auth_key`.
+
+This is also the reason why the key database differentiates its sets of keys based on the _remote_ device type. The server simply takes the `handshake_payload` from its set of keys associated with the current remote's device type, appends a random padding byte and then SAKE-encrypts that:
+
+```
+cipher = SAKE_encrypt(
+  msg = (DB.handshake_payload + (1 random byte))
+)
+```
+
+The resulting 20 bytes of ciphertext are then transmitted to the client.
+
+The client first needs to SAKE-decrypt this message. It can then use its own `permit_decrypt_key` to decrypt the server's 16 `handshake_payload` bytes using AES in ECB mode. The additional padding byte is just ignored:
+
+```
+server_permit = AES_ECB_decrypt(
+  key = DB.permit_decrypt_key,
+  msg = handshake_payload
+)
+```
+
+The decrypted permit's format is currently not very well understood:
 
 Byte index | Meaning
 -----------|------------
-0–15       | Session-encrypted permit
+0          | Constant 0x00
+1          | Server device type
+2–11       | ??? (the actual permit data)
+12–15      | CMAC tag for the previous 12 bytes
 
-The permit is padded with 1 random byte BEFORE session-level encryption.
+The client verifies the permit by recomputing its CMAC tag:
 
 ```
-Session-encrypted permit = (12 bytes of data) + (4 bytes of CMAC)
+permit_tag = CMAC_AES_4(
+  key = DB.permit_auth_key,
+  msg = server_permit[0..11]
+)
 ```
 
-`permit_decrypt_key` can be used to decrypt a permit using AES ECB mode. CMAC is then verified using `permit_auth_key`.
+Verification is successful if the recomputed permit tag is equal to the received one in `server_permit[12..15]`.
 
-The decrypted permit format is currently not very well understood.  The first byte has to be 0x00, the second has to equal the remote side's (prover) device type.
+> [!NOTE]
+> The server does not create the actual permit. It just sits in its SAKE key database, encoded with a key that only the client knows (as parts of _its_ key database). So the contents of this permit is not decided by either of them but solely by the entity that distributes the key databases.
 
 
-### 5_c
+### 5_s – client permit
 
-_TODO: document this_
+This is exactly the same as step `4_c` but with roles reversed.
 
 
 ---

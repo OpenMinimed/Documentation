@@ -16,8 +16,10 @@ Medtronic's 780G compatibility chart states:
 - MiniMed 640G: Guardian 2 Link with Enlite Sensor, or Guardian Link 3 with Guardian Sensor 3.
 - Guardian 2 Link works only with Enlite sensors.
 - Guardian Link 3 works only with Guardian Sensor 3.
-- Guardian Link 3 transmitters have `GL3` or `G` on front and Guardian Link 3 written underneath. A `G` alone does not identify the model; read the label underneath.
-- Guardian 2 Link may also show `G` on front and has Guardian 2 Link written underneath.
+- Guardian Link 3 RF (630G/640G/670G) has `G` on front and Guardian Link 3 written underneath.
+- Bluetooth Guardian Link 3 (770G/780G) has `GL3` on front and Guardian Link 3 written underneath.
+- Guardian Connect (standalone) has `GC` on front and Guardian Connect written underneath.
+- Guardian 2 Link has `G` on front and Guardian 2 Link written underneath; the label underneath identifies it.
 
 Source: [Medtronic Diabetes product compatibility chart](https://hcp.medtronic-diabetes.com.au/sites/default/files/compatibility_chart_780g.pdf).
 

@@ -6,10 +6,10 @@ Medtronic uses a custom cryptographic protocol over the GATT layer. It has a han
 
 | Version | Handshake | Usage |
 |---|---|---|
-| SAKE v1 | Static key database, 6 message challenge and CMAC carousel, permit exchange, SeqCrypt | Normal 700-series pump links: MiniMed Mobile to 740G/770G/780G, pump to Guardian 3/4 transmitters, Guardian app to Guardian 4 standalone transmitter, Accu-Chek Guide Link meter (device type 3) to pump, and CareLink Uploader/Windows uploader paths |
+| SAKE v1 | Static key database, 6 message challenge and CMAC carousel, permit exchange, SeqCrypt | Normal 700-series pump links: MiniMed Mobile to 740G/770G/780G, pump to Bluetooth Guardian Link 3 (770G/780G) and Guardian 4 transmitters, Guardian app to Guardian 4 standalone transmitter, Accu-Chek Guide Link meter (device type 3) to pump, and CareLink Uploader/Windows uploader paths |
 | SAKE v2 | Passkey plus SRP-6a, then permit exchange and the same secure link | Protocol version 2 path in MiniMed Mobile 2.5.0 code. `libandroid-sake-lib.so` v260 ships in MiniMed Mobile 2.6.0 and later builds, selected for interface version 2.0 and passkey pairing. Simplera standalone app uses SAKE v2 to pair with Simplera sensors. No production pump has been confirmed to use it yet. MiniMed Flex uses TLS 1.3, not SAKE v2 |
 
-Older Paradigm 5xx/7xx, Veo and 530G pumps use sub-GHz radio protocols and do not use the 700-series BLE SAKE link. 600-series pumps use meter bridges for upload; their BLE meter/CGM pairing paths and SAKE details remain partly unverified.
+Older Paradigm 5xx/7xx, Veo and 530G pumps use sub-GHz radio protocols and do not use the 700-series BLE SAKE link. 600-series pumps use meter bridges for upload; their pump-to-CGM link uses the Guardian Link 3 RF transmitter over 2.4 GHz IEEE 802.15.4 proprietary RF (Tel-D), not BLE SAKE. Their BLE meter pairing paths and remaining SAKE details are partly unverified.
 
 Detailed pages:
 

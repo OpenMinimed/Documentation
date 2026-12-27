@@ -39,6 +39,9 @@
 - Bluetooth SIG Continuous Glucose Monitoring Service specification
 - Medtronic MiniMed pump, sensor and transmitter user guides and technical guides
 - [Medtronic Diabetes product compatibility chart](https://hcp.medtronic-diabetes.com.au/sites/default/files/compatibility_chart_780g.pdf)
+- [Medtronic CGM compatibility page](https://www.medtronic-diabetes.com.au/cgm-compatibility)
+- [Medtronic sensor communication page](https://www.minimed.com/en-us/support/product-support/sensors/sensor-communication)
+- Medtronic Guardian Link 3 transmitter user guides (RF and Bluetooth variants)
 - Medtronic CareLink and update public notices
 
 ## Internal and community research
@@ -49,7 +52,7 @@
 ## Image credits
 
 - MiniMed 780G pump image: [Minimed780G.jpg](https://commons.wikimedia.org/wiki/File:Minimed780G.jpg) by Deepsnowi80, CC BY-SA 4.0, via Wikimedia Commons.
-- MiniMed Paradigm pump, 670G teardown and Accu-Chek Guide Link board images: community photos from the OpenMinimed Discord.
+- MiniMed Paradigm pump, 670G teardown/battery-compartment/chip-marking and Accu-Chek Guide Link board images: community photos from the OpenMinimed Discord.
 - Simplera board photos: OpenMinimed Documentation.
 
 ## Evidence labels

@@ -27,10 +27,11 @@ _MiniMed 780G pump. Photo by Deepsnowi80, Wikimedia Commons, CC BY-SA 4.0._
 | Enlite sensor and transmitter | Sensor and transmitter | Sub-GHz RF 868/916 MHz | Paradigm 5xx/7xx, Veo | [Enlite](devices/sensors/enlite.md) |
 | Guardian 2 Link transmitter | Transmitter, MMT-7775 | 2.4 GHz RF generation | Enlite sensor, 640G and some Enlite systems | [Guardian 2 Link](devices/transmitters/guardian-2-link.md) |
 | Guardian 3 sensor | Sensor, MMT-7020 | Connects to Guardian Link 3 | 600-series and 700-series pumps | [Guardian 3](devices/sensors/guardian-3.md) |
-| Guardian Link 3 transmitter | Transmitter, MMT-7911 | BLE 2.4 GHz | Guardian 3 sensor, 600/700-series pumps | [Guardian Link 3](devices/transmitters/guardian-link-3.md) |
+| Guardian Link 3 (RF) | Transmitter, MMT-7811; kit MMT-7810 / MMT-7810W1 | 2.4 GHz IEEE 802.15.4 proprietary RF (Tel-D) | Guardian Sensor 3; 630G/640G/670G | [Guardian Link 3](devices/transmitters/guardian-link-3.md) |
+| Bluetooth Guardian Link 3 | Transmitter, MMT-7911 / MMT-7911W5; kit MMT-7910 | BLE 2.4 GHz | Guardian Sensor 3; 770G/780G only | [Guardian Link 3](devices/transmitters/guardian-link-3.md) |
 | Guardian 4 sensor | Sensor, MMT-7040 | Connects to Guardian 4 transmitter | 770G/780G; 740G unverified | [Guardian 4](devices/sensors/guardian-4.md) |
 | Guardian 4 transmitter | Transmitter, MMT-7841 grey and orange variants | BLE 2.4 GHz | Guardian 4 sensor, pump or standalone | [Guardian 4 transmitter](devices/transmitters/guardian-4-transmitter.md) |
-| Guardian Connect | Standalone sensor and transmitter | BLE to Guardian Connect app | Standalone CGM, not a pump | [Guardian Connect](devices/transmitters/guardian-connect.md) |
+| Guardian Connect | Standalone Guardian Sensor 3 and MMT-7821 transmitter | BLE 4.0 to Guardian Connect app | Standalone CGM, not a pump | [Guardian Connect](devices/transmitters/guardian-connect.md) |
 | Simplera | All-in-one disposable sensor | BLE to Simplera app | Standalone CGM | [Simplera](devices/sensors/simplera.md) |
 | Simplera Sync | All-in-one disposable sensor | BLE to pump | 780G | [Simplera Sync](devices/sensors/simplera-sync.md) |
 | Instinct | Abbott-made sensor | NFC start through new MiniMed app, then pump link | MiniMed Flex; earlier 780G interface 1.3 report unverified | [Instinct](devices/sensors/instinct.md) |

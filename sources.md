@@ -1,0 +1,61 @@
+# Sources
+
+## OpenMinimed
+
+- [OpenMinimed/Documentation](https://github.com/OpenMinimed/Documentation)
+- [OpenMinimed/PythonSake](https://github.com/OpenMinimed/PythonSake)
+- [OpenMinimed/JavaSake](https://github.com/OpenMinimed/JavaSake)
+- [OpenMinimed/PythonPumpConnector](https://github.com/OpenMinimed/PythonPumpConnector)
+- [OpenMinimed/JavaPumpConnector](https://github.com/OpenMinimed/JavaPumpConnector)
+- [OpenMinimed/SakeLibraryRE](https://github.com/OpenMinimed/SakeLibraryRE)
+- [OpenMinimed/NativeSakeTests](https://github.com/OpenMinimed/NativeSakeTests)
+- [OpenMinimed/MedtronicGattLibrary](https://github.com/OpenMinimed/MedtronicGattLibrary)
+- [OpenMinimed/PebbleOS](https://github.com/OpenMinimed/PebbleOS)
+
+## Community projects
+
+- [sarunia/Med-Link-v3](https://github.com/sarunia/Med-Link-v3)
+- [sarunia/Med-Link-v4](https://github.com/sarunia/Med-Link-v4)
+- [sarunia/Med-Link-v5](https://github.com/sarunia/Med-Link-v5)
+- [sarunia/Med-Link-v6-prototype](https://github.com/sarunia/Med-Link-v6-prototype)
+- [sarunia/Enlite-receiver-sniffer](https://github.com/sarunia/Enlite-receiver-sniffer)
+- [sarunia/Symulator-nadajnika-Enlite](https://github.com/sarunia/Symulator-nadajnika-Enlite)
+- [sarunia/MinimedCGMtransmitterSimulator](https://github.com/sarunia/MinimedCGMtransmitterSimulator)
+- [LoopKit/MinimedKit](https://github.com/LoopKit/MinimedKit)
+- [LoopKit/mdtsim](https://github.com/LoopKit/mdtsim)
+- [ps2/minimed_rf](https://github.com/ps2/minimed_rf)
+- [ps2/rtlmm](https://github.com/ps2/rtlmm)
+- [jaylagorio/MinimedTeardown](https://github.com/jaylagorio/MinimedTeardown)
+- [pazaan/decoding-contour-next-link](https://github.com/pazaan/decoding-contour-next-link)
+- [pazaan/decocare](https://github.com/pazaan/decocare)
+- [ondrej1024/ddguard](https://github.com/ondrej1024/ddguard)
+- [nightscout/minimed-connect-to-nightscout](https://github.com/nightscout/minimed-connect-to-nightscout)
+- [lightswitch2159/claudelink](https://github.com/lightswitch2159/claudelink)
+
+## Documents and specifications
+
+- Bluetooth SIG GATT Specification Supplement
+- Bluetooth SIG Insulin Delivery Profile and Service specifications
+- Bluetooth SIG Continuous Glucose Monitoring Service specification
+- Medtronic MiniMed pump, sensor and transmitter user guides and technical guides
+- [Medtronic Diabetes product compatibility chart](https://hcp.medtronic-diabetes.com.au/sites/default/files/compatibility_chart_780g.pdf)
+- Medtronic CareLink and update public notices
+
+## Internal and community research
+
+- OpenMinimed community research
+- Unpublished OpenMinimed research repositories and notes
+
+## Image credits
+
+- MiniMed 780G pump image: [Minimed780G.jpg](https://commons.wikimedia.org/wiki/File:Minimed780G.jpg) by Deepsnowi80, CC BY-SA 4.0, via Wikimedia Commons.
+- MiniMed Paradigm pump, 670G teardown and Accu-Chek Guide Link board images: community photos from the OpenMinimed Discord.
+- Simplera board photos: OpenMinimed Documentation.
+
+## Evidence labels
+
+- verified: seen on real hardware
+- decompiled: read from decompiled app or library
+- code-read: read from open-source or local code
+- documented: stated in a manual, specification or capture
+- inferred: reasoning not yet confirmed

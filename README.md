@@ -1,37 +1,47 @@
 # OpenMinimed Documentation
 
-This is a collection of mostly reverse-engineering notes that will (hopefully) evolve into a more complete documentation of the technical details behind the _Bluetooth LE_-capable MiniMed insulin pumps.
+Technical documentation for Medtronic MiniMed pumps, sensors, transmitters, apps and related protocols.
 
+This repository is public. It contains reusable device and protocol facts.
 
 ## General
 
-* [Glossary](glossary.md)
+- [Glossary](glossary.md)
+- [Roadmap and open questions](roadmap.md)
+- [GATT data conventions](reference/gatt-data-conventions.md)
+- [Ecosystem and related projects](ecosystem/related_projects.md)
+- [Sources](sources.md)
 
+## Devices
 
-## Bluetooth
+- [Device overview](device_overview.md)
+- [Device page index](devices/README.md)
+- [APK inventory](devices/apps/apk_inventory.md)
 
-* [Bluetooth communication](bluetooth.md)
-* [Data types and notational conventions](gatt-data-conventions.md)
-* [GATT Streaming](gatt-streaming.md)
-* [App GATT services](app-services.md)
-* [Pump GATT services](pump-services.md)
-    * [Certificate Management Service](cm-service.md)
-    * [Continuous Glucose Monitoring Service](cgm-service.md)
-    * [History And Trace Service](hat-service.md)
-    * [Insulin Delivery Service](idd-service.md)
-    * [Network Operational State Service](nos-service.md)
-    * [Secure Session Establishment Service](sse-service.md)
-    * [Firmware Update Service](fwu-service.md)
+## Protocols
 
+- [Bluetooth communication](protocols/bluetooth.md)
+- [GATT Streaming](protocols/gatt-streaming.md)
+- [SAKE protocol v1](protocols/sake.md)
+- [SAKE v2](protocols/sake-v2.md)
+- [SAKE permit verification](protocols/sake-permits.md)
+- [SAKE key databases](protocols/key_databases.md)
 
-## SAKE encryption
+## Services
 
-* [SAKE protocol documentation](sake.md)
-* [SAKE Key databases](key_databases.md)
-
+- [Pump GATT services](services/pump-services.md)
+  - [Continuous Glucose Monitoring Service](services/cgm-service.md)
+  - [History And Trace Service](services/hat-service.md)
+  - [Insulin Delivery Service](services/idd-service.md)
+  - [Network Operational State Service](services/nos-service.md)
+- [App GATT services](services/app-services.md)
 
 ## Hardware
 
-* [Charger notes](charger_notes.md)
-* [Sensors and transmitters](device_models.md)
+- [Charger notes](hardware/charger_notes.md)
+- [Sensors and transmitters](hardware/device_models.md)
+- [Simplera board photos](hardware/simplera_board_photos/)
 
+## Evidence and conventions
+
+Use these evidence levels where a source or certainty matters: verified, decompiled, code-read, documented or inferred. See [GATT data conventions](reference/gatt-data-conventions.md) for byte order, field types and notational rules.

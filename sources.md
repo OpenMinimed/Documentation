@@ -52,8 +52,8 @@
 ## Image credits
 
 - MiniMed 780G pump image: [Minimed780G.jpg](https://commons.wikimedia.org/wiki/File:Minimed780G.jpg) by Deepsnowi80, CC BY-SA 4.0, via Wikimedia Commons.
-- MiniMed Paradigm pump, 670G teardown/battery-compartment/chip-marking and Accu-Chek Guide Link board images: community photos from the OpenMinimed Discord.
-- Simplera board photos: OpenMinimed Documentation.
+- MiniMed Paradigm pump, 670G teardown/battery-compartment and Accu-Chek Guide Link board images: community photos from the OpenMinimed Discord.
+- Simplera board photos, including the chip-marking close-up: community photos from the OpenMinimed Discord and OpenMinimed Documentation.
 
 ## Evidence labels
 

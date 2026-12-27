@@ -19,6 +19,10 @@ _Simplera sensor PCB, unit 1. Photo from OpenMinimed Documentation._
 
 _Simplera sensor PCB, unit 2. Photo from OpenMinimed Documentation._
 
+![Simplera board chip marking location](../../hardware/simplera_board_photos/unit_1/chip-marking.png)
+
+_Simplera board close-up with the arrow pointing to a chip marking location. The package appears unmarked or dot-marked; community assessment suggests a custom ASIC or flip-chip package (inferred). Photo from the OpenMinimed Discord._
+
 - One-piece disposable sensor and electronics.
 - Community PCB inspection found custom ASIC and a small MCU without useful markings.
 - FCC filing OH2BLEGST1 references Simplera and MMT-5100.

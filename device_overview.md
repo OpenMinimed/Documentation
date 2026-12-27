@@ -13,7 +13,7 @@ _MiniMed 780G pump. Photo by Deepsnowi80, Wikimedia Commons, CC BY-SA 4.0._
 | Paradigm 5xx/7xx | 512, 515, 522, 523, 712, 715, 722, 723 and variants | Sub-GHz RF 868/916 MHz through RileyLink or meter bridge | Legacy RF protocol, no BLE SAKE | Enlite | [Paradigm](devices/pumps/paradigm.md) |
 | Paradigm Veo | 554, 754 | Sub-GHz RF 868/916 MHz | Same RF generation | Enlite | [Paradigm Veo](devices/pumps/paradigm-veo.md) |
 | 530G | 530G | Legacy RF generation; see device page | Legacy RF pairing details not public | Enlite generation | [600-series](devices/pumps/530g-630g-640g-670g.md) |
-| 630G / 640G / 670G | 630G, 640G, 670G | 600-series NGP, Contour Next Link 2.4 radio bridge, no direct open phone BLE link | 600-series pairing and key handling not publicly documented | Guardian Link 3 / Enlite generation | [600-series](devices/pumps/530g-630g-640g-670g.md) |
+| 630G / 640G / 670G | 630G, 640G, 670G | 600-series NGP; 2.4 GHz IEEE 802.15.4 proprietary RF (Tel-D); no Bluetooth/BLE; Contour Next Link 2.4 meter/upload bridge with remote bolus | 600-series proprietary RF pairing and key handling not publicly documented | Guardian Link 3 RF / Enlite generation | [600-series](devices/pumps/530g-630g-640g-670g.md) |
 | 720G | 720G | BLE 2.4 GHz, SAKE | BLE SAKE | Guardian Link 3 | [720G and 740G](devices/pumps/720g-740g.md) |
 | 740G | MMT-1812, MMT-1862 | BLE 2.4 GHz, SAKE | BLE SAKE | Guardian 3; Guardian 4 compatibility unverified by model and region | [720G and 740G](devices/pumps/720g-740g.md) |
 | 770G | MMT-1880 | BLE 2.4 GHz, SAKE | BLE SAKE | Guardian Link 3 | [770G and 780G](devices/pumps/770g-780g.md) |
@@ -51,7 +51,7 @@ _MiniMed 780G pump. Photo by Deepsnowi80, Wikimedia Commons, CC BY-SA 4.0._
 
 | Accessory | Role | Page |
 |---|---|---|
-| Contour Next Link 2.4 | USB radio bridge and meter for 600-series pumps | [Contour Next Link 2.4](devices/accessories/contour-next-link.md) |
+| Contour Next Link 2.4 | USB radio bridge, meter and remote bolus remote for 600-series pumps | [Contour Next Link 2.4](devices/accessories/contour-next-link.md) |
 | Accu-Chek Guide Link | BLE blood glucose meter paired to pumps | [Accu-Chek Guide Link](devices/accessories/accu-chek-guide-link.md) |
 | CareLink USB adapter | Blue USB BLE adapter for pump CareLink upload | [CareLink USB adapter](devices/accessories/carelink-usb.md) |
 | PebbleOS MiniMed fork | Smartwatch direct BLE link to 780G | [PebbleOS](devices/accessories/pebbleos.md) |

@@ -42,6 +42,9 @@
 - [Medtronic CGM compatibility page](https://www.medtronic-diabetes.com.au/cgm-compatibility)
 - [Medtronic sensor communication page](https://www.minimed.com/en-us/support/product-support/sensors/sensor-communication)
 - Medtronic Guardian Link 3 transmitter user guides (RF and Bluetooth variants)
+- [Medtronic Contour Next Link 2.4 meter user guide](https://www.minimed.com/content/dam/documents/en-us/CONTOUR-Next-LINK-2.4-Meter-UserGuide.pdf)
+- Medtronic MiniMed 630G, 640G and 670G system user guides and remote bolus support pages
+- [FDA 770G SSED P160017S076](https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160017S076B.pdf) (documents 670G lack of Bluetooth and 770G BLE transition)
 - Medtronic CareLink and update public notices
 
 ## Internal and community research

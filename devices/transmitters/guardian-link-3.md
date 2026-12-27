@@ -6,7 +6,7 @@ MiniMed Guardian Link 3 transmitter family. Both variants pair only with the Gua
 
 | Variant | Model and product code | Front marking | Compatible pumps | Radio | Protocol |
 |---|---|---|---|---|---|
-| Guardian Link 3 (non-Bluetooth RF) | Transmitter MMT-7811; kit MMT-7810 / MMT-7810W1 | `G` | MiniMed 630G, 640G and 670G | 2.4 GHz IEEE 802.15.4 proprietary Medtronic RF | Tel-D / proprietary RF; not BLE, not SAKE |
+| Guardian Link 3 (non-Bluetooth RF) | Transmitter MMT-7811; kit MMT-7810 / MMT-7810W1 | `G` | MiniMed 630G, 640G and 670G | 2.4 GHz IEEE 802.15.4 proprietary Medtronic RF | Tel-D (FDA 770G SSED) / proprietary RF; not BLE, not SAKE |
 | Bluetooth Guardian Link 3 | Transmitter MMT-7911 / MMT-7911W1; kit MMT-7910; product code MMT-7911W5 | `GL3` | MiniMed 770G and 780G only; not compatible with 640G or 670G | BLE 2.4 GHz (Bluetooth 4.0 / 4.2 LE) | BLE with SAKE on 700-series pump links |
 
 - Also written MMT-7911WW on some labels.

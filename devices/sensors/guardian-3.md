@@ -7,7 +7,7 @@ MiniMed Guardian Sensor 3, model MMT-7020.
 - Guardian Sensor 3, model MMT-7020. Regional packaging codes include MMT-7020C5, MMT-7020C, MMT-7020D, MMT-7020A and MMT-7020LA. No hardware difference documented.
 - 7-day wear, requires calibrations.
 - The same sensor works with three transmitter families:
-  - **Guardian Link 3 RF transmitter** (MMT-7811; kit MMT-7810 / MMT-7810W1; front marking `G`): for MiniMed 630G, 640G and 670G pumps. Uses 2.4 GHz IEEE 802.15.4 proprietary Medtronic RF (Tel-D in the 670G FDA SSED), not Bluetooth/BLE. Not compatible with 700-series pumps or phone apps.
+  - **Guardian Link 3 RF transmitter** (MMT-7811; kit MMT-7810 / MMT-7810W1; front marking `G`): for MiniMed 630G, 640G and 670G pumps. Uses 2.4 GHz IEEE 802.15.4 proprietary Medtronic RF (Tel-D in the FDA 770G SSED), not Bluetooth/BLE. Not compatible with 700-series pumps or phone apps.
   - **Bluetooth Guardian Link 3 transmitter** (MMT-7911 / MMT-7911W1; kit MMT-7910; front marking `GL3`; product code MMT-7911W5): for MiniMed 770G and 780G pumps only. Uses BLE 2.4 GHz. Not compatible with 640G or 670G.
   - **Guardian Connect transmitter** (MMT-7821; product code MMT-7820LME / 7821-Lxx; front marking `GC`): standalone BLE 4.0 transmitter for the Guardian Connect app. Not a pump transmitter and not compatible with 640G/670G pumps.
 - Guardian 2 Link MMT-7775 is not compatible with Guardian Sensor 3. It is Enlite only.

@@ -13,7 +13,7 @@ _MiniMed 780G pump. Photo by Deepsnowi80, Wikimedia Commons, CC BY-SA 4.0._
 | Paradigm 5xx/7xx | 512, 515, 522, 523, 712, 715, 722, 723 and variants | Sub-GHz RF 868/916 MHz through RileyLink or meter bridge | Legacy RF protocol, no BLE SAKE | Enlite | [Paradigm](devices/pumps/paradigm.md) |
 | Paradigm Veo | 554, 754 | Sub-GHz RF 868/916 MHz | Same RF generation | Enlite | [Paradigm Veo](devices/pumps/paradigm-veo.md) |
 | 530G | 530G | Legacy RF generation; see device page | Legacy RF pairing details not public | Enlite generation | [600-series](devices/pumps/530g-630g-640g-670g.md) |
-| 630G / 640G / 670G | 630G, 640G, 670G | 600-series NGP; 2.4 GHz IEEE 802.15.4 proprietary RF (Tel-D); no Bluetooth/BLE; Contour Next Link 2.4 meter/upload bridge with remote bolus | 600-series proprietary RF pairing and key handling not publicly documented | Guardian Link 3 RF / Enlite generation | [600-series](devices/pumps/530g-630g-640g-670g.md) |
+| 630G / 640G / 670G | 630G, 640G, 670G | 600-series NGP; 2.4 GHz IEEE 802.15.4 proprietary RF (Tel-D in FDA 770G SSED); no Bluetooth/BLE; Contour Next Link 2.4 meter/upload bridge with remote bolus | 600-series proprietary RF pairing and key handling not publicly documented | Guardian Link 3 RF / Enlite generation | [600-series](devices/pumps/530g-630g-640g-670g.md) |
 | 720G | 720G | BLE 2.4 GHz, SAKE | BLE SAKE | Guardian Link 3 | [720G and 740G](devices/pumps/720g-740g.md) |
 | 740G | MMT-1812, MMT-1862 | BLE 2.4 GHz, SAKE | BLE SAKE | Guardian 3; Guardian 4 compatibility unverified by model and region | [720G and 740G](devices/pumps/720g-740g.md) |
 | 770G | MMT-1880 | BLE 2.4 GHz, SAKE | BLE SAKE | Guardian Link 3 | [770G and 780G](devices/pumps/770g-780g.md) |
@@ -27,7 +27,7 @@ _MiniMed 780G pump. Photo by Deepsnowi80, Wikimedia Commons, CC BY-SA 4.0._
 | Enlite sensor and transmitter | Sensor and transmitter | Sub-GHz RF 868/916 MHz | Paradigm 5xx/7xx, Veo | [Enlite](devices/sensors/enlite.md) |
 | Guardian 2 Link transmitter | Transmitter, MMT-7775 | 2.4 GHz RF generation | Enlite sensor, 640G and some Enlite systems | [Guardian 2 Link](devices/transmitters/guardian-2-link.md) |
 | Guardian 3 sensor | Sensor, MMT-7020 | Connects to Guardian Link 3 | 600-series and 700-series pumps | [Guardian 3](devices/sensors/guardian-3.md) |
-| Guardian Link 3 (RF) | Transmitter, MMT-7811; kit MMT-7810 / MMT-7810W1 | 2.4 GHz IEEE 802.15.4 proprietary RF (Tel-D) | Guardian Sensor 3; 630G/640G/670G | [Guardian Link 3](devices/transmitters/guardian-link-3.md) |
+| Guardian Link 3 (RF) | Transmitter, MMT-7811; kit MMT-7810 / MMT-7810W1 | 2.4 GHz IEEE 802.15.4 proprietary RF (Tel-D in FDA 770G SSED) | Guardian Sensor 3; 630G/640G/670G | [Guardian Link 3](devices/transmitters/guardian-link-3.md) |
 | Bluetooth Guardian Link 3 | Transmitter, MMT-7911 / MMT-7911W5; kit MMT-7910 | BLE 2.4 GHz | Guardian Sensor 3; 770G/780G only | [Guardian Link 3](devices/transmitters/guardian-link-3.md) |
 | Guardian 4 sensor | Sensor, MMT-7040 | Connects to Guardian 4 transmitter | 770G/780G; 740G unverified | [Guardian 4](devices/sensors/guardian-4.md) |
 | Guardian 4 transmitter | Transmitter, MMT-7841 grey and orange variants | BLE 2.4 GHz | Guardian 4 sensor, pump or standalone | [Guardian 4 transmitter](devices/transmitters/guardian-4-transmitter.md) |

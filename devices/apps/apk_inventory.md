@@ -10,8 +10,8 @@ Inventory of Medtronic Android app packages used for research. The binary files 
 | MiniMed Mobile US | `com.medtronic.diabetes.minimedmobile.us` | 2.1.0, 2.2.0, 2.2.1, 2.5.0, 2.7.0, 2.8.0, 2.9.0, 3.1.0, 3.1.1, 3.1.2 | APK, XAPK | US variant |
 | New MiniMed app | `com.minimed.diabetes.instinct.us` | 1.2.1 (Android), 1.3.1 build 208 (iOS) | XAPK with split APKs, IPA | MiniMed Flex pump app with Instinct, Simplera Sync and Guardian 4 support. Android 1.2.1 and iOS 1.3.1 studied. See [New MiniMed app](minimed-instinct.md). |
 | Guardian | `com.medtronic.diabetes.guardian` | 1.1.0, 1.1.1, 1.3.0, 1.3.1, 1.3.2, 1.3.4, 1.4.0, 1.5.0, 1.5.1, 1.6.0 | APK, XAPK | 1.3.4 and 1.6.0 analyzed. See [Guardian app](guardian-app.md). |
-| Guardian Connect EU | `com.medtronic.diabetes.guardianconnect` | 3.2.0, 3.3.0, 3.3.1, 3.4.0, 3.4.1, 3.4.3, 3.5.0 | APK | Older standalone Guardian Connect app. See [Guardian Connect app](guardian-connect-app.md). |
-| Guardian Connect US | `com.medtronic.diabetes.guardianconnect.us` | 4.1.0, 4.1.1, 4.3.0 | APK, XAPK | US variant |
+| Guardian Connect EU | `com.medtronic.diabetes.guardianconnect` | 3.2.0, 3.3.0, 3.3.1, 3.4.0, 3.4.1, 3.4.3, 3.5.0 | APK | Older standalone Guardian Connect app. All versions analyzed for the private GATT protocol. See [Guardian Connect app](guardian-connect-app.md). |
+| Guardian Connect US | `com.medtronic.diabetes.guardianconnect.us` | 4.1.0, 4.1.1, 4.3.0 | APK, XAPK | US variant. All versions analyzed for the private GATT protocol. |
 | Guardian Clinical | `com.medtronic.diabetes.guardianclinical` | 1.1.0 | XAPK | Clinical variant |
 | MiniMed Clinical | `com.medtronic.diabetes.minimedclinical` | 1.1.0, 2.0.0, 2.0.1 | APK | Clinical variant |
 | Simplera EU | `com.medtronic.diabetes.simplera.eu` | 1.3.1, 1.3.2, 1.3.3, 1.5.0, 1.5.2 | XAPK | See [Simplera app](simplera-app.md). |

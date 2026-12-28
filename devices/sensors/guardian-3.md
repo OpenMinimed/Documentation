@@ -16,8 +16,9 @@ MiniMed Guardian Sensor 3, model MMT-7020.
 
 - 600-series pump use goes through the Guardian Link 3 RF transmitter. It uses proprietary IEEE 802.15.4 RF pairing, not BLE SAKE.
 - 700-series pump use goes through the Bluetooth Guardian Link 3 transmitter and uses BLE with SAKE.
-- Standalone use goes through the Guardian Connect transmitter and Guardian Connect app with BLE and SAKE.
-- Guardian 3 and Guardian 4 use different key databases for phone and pump links.
+- Standalone use goes through the Guardian Connect transmitter (MMT-7821) and Guardian Connect app. Official app versions 3.2.0 to 3.5.0 (EU) and 4.1.0 to 4.3.0 (US) use private service `b0202e40-...` with AES-128-CTR and HMAC-SHA256, not CGMS `0x181F` or SAKE.
+- The third-party [MMT7821-Client](../apps/mmt7821-client.md) app implements the same private GATT service and crypto flow for direct MMT-7821 access. OpenMinimed has not verified it on hardware.
+- Guardian 3 and Guardian 4 use different key databases for phone and pump links. The Guardian Connect MMT-7821 link does not use SAKE key databases.
 
 ## Behavior
 
@@ -27,12 +28,13 @@ MiniMed Guardian Sensor 3, model MMT-7020.
 
 ## Open-source support
 
-- xDrip+ reads Guardian app notifications or CareLink follower data, no direct open BLE driver from OpenMinimed yet.
+- [MMT7821-Client](../apps/mmt7821-client.md) is a third-party GPL-3.0 Android client that claims direct BLE support for MMT-7821 with Enlite and Guardian Sensor 3.
+- xDrip+ reads Guardian app notifications or CareLink follower data. No direct open BLE driver from OpenMinimed yet.
 - CareLink followers read uploaded data.
 
 ## Key databases
 
-Phone-to-Guardian key database details are in [SAKE key databases](../../protocols/key_databases.md). Pump-to-CGM key database is not published.
+SAKE phone-to-Guardian key database details are in [SAKE key databases](../../protocols/key_databases.md). The Guardian Connect MMT-7821 phone link does not use SAKE; it uses a fixed 16-byte key in the app and a random per-install key. Pump-to-CGM key database is not published.
 
 ## Sources
 
@@ -42,5 +44,7 @@ Phone-to-Guardian key database details are in [SAKE key databases](../../protoco
 - [Guardian Link 3 Bluetooth transmitter user guide](https://www.minimed.com/content/dam/documents/en-us/Guardian-Link-3-Transmitter-with-MiniMed-770G-User-Guide.pdf.coredownload.inline.pdf)
 - [Guardian Connect transmitter user guide](https://www.medtronicdiabetes.com/sites/default/files/library/download-library/user-guides/GuardianT%20Connect%20CGM%20System%20User%20Guide.PDF)
 - [FDA 770G SSED P160017S076](https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160017S076B.pdf)
+- [MMT7821-Client](https://github.com/EvgeniyKrasnyanskiy/MMT7821-Client)
+- [APK inventory](../apps/apk_inventory.md)
 
-See [Device overview](../../device_overview.md), [Guardian Link 3](../transmitters/guardian-link-3.md), [Guardian 4](guardian-4.md).
+See [Device overview](../../device_overview.md), [Guardian Link 3](../transmitters/guardian-link-3.md), [Guardian Connect](../transmitters/guardian-connect.md), [MMT7821-Client](../apps/mmt7821-client.md), [Guardian 4](guardian-4.md).

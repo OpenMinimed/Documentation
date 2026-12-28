@@ -31,6 +31,7 @@
 - [ondrej1024/ddguard](https://github.com/ondrej1024/ddguard)
 - [nightscout/minimed-connect-to-nightscout](https://github.com/nightscout/minimed-connect-to-nightscout)
 - [lightswitch2159/claudelink](https://github.com/lightswitch2159/claudelink)
+- [EvgeniyKrasnyanskiy/MMT7821-Client](https://github.com/EvgeniyKrasnyanskiy/MMT7821-Client)
 
 ## Documents and specifications
 
@@ -51,6 +52,9 @@
 
 - OpenMinimed community research
 - Unpublished OpenMinimed research repositories and notes
+- Guardian Connect app APK protocol analysis, EU 3.2.0 to 3.5.0 and US 4.1.0 to 4.3.0 (private service `b0202e40-...`, AES-CTR and HMAC-SHA256)
+- [Guardian Connect GATT dump by ViktorSchlaffer](https://gist.github.com/ViktorSchlaffer/75a1b6a6a9dff961da58fdaa6f40d8fa) (shows CGMS and SAKE services; does not match Guardian Connect app 3.2.0 to 4.3.0)
+- [NightscoutFoundation/xDrip discussion 2438](https://github.com/NightscoutFoundation/xDrip/discussions/2438)
 
 ## Image credits
 

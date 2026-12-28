@@ -50,6 +50,7 @@ Med-Link v3 and v5 are the main references for the Veo and 722 remote key fob pr
 | [lightswitch2159/claudelink](https://github.com/lightswitch2159/claudelink) | 722 and compatible pumps | 916 MHz RFM69, BLE | RileyLink-compatible bridge on nRF52840 |
 | [pazaan/Orangelink-Firmware](https://github.com/pazaan/Orangelink-Firmware) | 916/868 MHz pumps | RFM69, BLE | RileyLink-compatible firmware |
 | [RileyLink](https://github.com/ps2/rileylink) | 916 MHz pumps | CC1110, BLE | Original bridge hardware and firmware |
+| [EvgeniyKrasnyanskiy/MMT7821-Client](https://github.com/EvgeniyKrasnyanskiy/MMT7821-Client) | Guardian Connect MMT-7821, Enlite, Guardian Sensor 3 | BLE | Offline Android client, GPL-3.0. Private GATT service and AES-CTR/HMAC-SHA256 handshake matching official Guardian Connect app 3.2.0 to 4.3.0. Not hardware-verified by OpenMinimed. See [MMT7821-Client](../devices/apps/mmt7821-client.md) |
 | GlycemicGPT / Lumose | 740G/780G, Guardian | BLE SAKE, CareLink | Android app, CareLink follower |
 | PebbleOS fork | 780G | BLE SAKE | Direct pump to watch link, Dual mode |
 | xDrip+ CareLink follower | CareLink accounts | HTTPS | Read-only cloud follower |
@@ -60,7 +61,7 @@ Med-Link v3 and v5 are the main references for the Veo and 722 remote key fob pr
 - 530G/630G/640G/670G: Contour Next Link 2.4, CareLink Uploader, no direct open phone BLE driver known
 - 720G/740G/770G/780G: BLE SAKE, CareLink cloud, OpenMinimed connectors
 - Flex: BLE TLS 1.3 and certificates, new app, research in progress
-- Guardian 3 and 4: BLE SAKE, pump or standalone transmitter
+- Guardian 3 and 4: BLE SAKE, pump or standalone transmitter. Guardian Connect MMT-7821 also has a third-party direct BLE Android client, MMT7821-Client
 - Simplera: standalone SAKE v2 sensor link, BLE GATT layout open. Simplera Sync: pump sensor, protocol open
 - Instinct: NFC start through new MiniMed app
 
